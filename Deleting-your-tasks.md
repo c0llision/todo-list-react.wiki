@@ -1,0 +1,1 @@
+To delete a task, go to your homepage and click the black x next to the task you wish to delete. It will immediately disappear and will be removed from the database.
